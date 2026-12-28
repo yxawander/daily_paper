@@ -1,0 +1,29 @@
+# OS / editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+.obsidian/
+*.swp
+
+# Temporary downloads / archives
+*.tmp
+*.part
+*.crdownload
+*.zip
+*.log
+.cache/
+tmp/
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Credentials and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
